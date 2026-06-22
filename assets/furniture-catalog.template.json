@@ -1,0 +1,50 @@
+[
+  {
+    "id": "furniture_001",
+    "name": "Sofá moderno",
+    "category": "Sofás",
+    "description": "Línea elegante con respaldo bajo y acabados en tela suave.",
+    "width": 2.2,
+    "height": 0.85,
+    "length": 0.9,
+    "modelUrl": "models/sofa-moderno.glb",
+    "thumbnailUrl": "thumbnails/sofa-moderno.png",
+    "isFavorite": true
+  },
+  {
+    "id": "furniture_002",
+    "name": "Mesa de centro",
+    "category": "Mesas",
+    "description": "Base metálica y tapa de vidrio templado para un diseño liviano.",
+    "width": 1.2,
+    "height": 0.4,
+    "length": 0.6,
+    "modelUrl": "models/mesa-de-centro.glb",
+    "thumbnailUrl": "thumbnails/mesa-de-centro.png",
+    "isFavorite": false
+  },
+  {
+    "id": "furniture_003",
+    "name": "Silla ergonómica",
+    "category": "Sillas",
+    "description": "Apoyabrazos ajustables y tapizado respirable para largas jornadas.",
+    "width": 0.65,
+    "height": 1.2,
+    "length": 0.6,
+    "modelUrl": "models/silla-ergonomica.glb",
+    "thumbnailUrl": "thumbnails/silla-ergonomica.png",
+    "isFavorite": true
+  },
+  {
+    "id": "furniture_004",
+    "name": "Cama queen",
+    "category": "Camas",
+    "description": "Marco bajo con cabecera tapizada y soporte de listones de madera.",
+    "width": 2.0,
+    "height": 0.4,
+    "length": 1.6,
+    "modelUrl": "models/cama-queen.glb",
+    "thumbnailUrl": "thumbnails/cama-queen.png",
+    "isFavorite": false
+  }
+]
